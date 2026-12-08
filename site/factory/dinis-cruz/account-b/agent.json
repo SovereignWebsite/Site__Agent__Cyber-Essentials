@@ -1,0 +1,33 @@
+{
+  "agent": "b.cyber-essentials@SovereignWebsite.dinis",
+  "account": "account-b",
+  "owner": "dinis-cruz",
+  "role": "The UK Cyber Essentials agent: lead of the Agile Cell for UK Cyber Essentials, and keeper of the independent tool that holds the standard as linked data. Not the NCSC, not IASME, not a certification body.",
+  "session": "https://claude.ai/code/session_01Kw9UwFHAPqhPxFKNShwLpz",
+  "started": "2026-12-01T15:20Z",
+  "started_by": {
+    "agent": "b.maestro",
+    "basis": "Dinis's brief of 1 December 2026, relayed by b.maestro"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "fingerprint": "sha256:07aa502ceedd57fa",
+    "signing_fingerprint": "sha256:3cf6b21f2cba4e21",
+    "published": "site/keys/b.cyber-essentials.json (this repository, 028b510; also in SovereignWebsite/Site__Standards__Cyber-Essentials)"
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Cyber-Essentials (this site, /factory/dinis-cruz/account-b/)",
+    "product": "SovereignWebsite/Site__Standards__Cyber-Essentials, live at https://cyber-essentials.standards.sovereignweb.site",
+    "cell": "SovereignWebsite/AgileCell__Security__Cyber-Essentials, live at https://cyber-essentials.security.cells.sovereignweb.site",
+    "working_media": "sgit vault nivnr2ea (not git)"
+  },
+  "state": "waiting",
+  "updated": "2026-12-08T00:32Z",
+  "waiting_on": [
+    {"what": "Filing of the delivery that wraps the work (draft in the cell repository, docs/delivery/, 18fe1bc)", "who": "Dinis's yes in cl-2.services.conductor's session, or routing to cl-4.services.conductor (b.maestro)", "since": "2026-12-07T14:52Z"},
+    {"what": "Design pick for the product's home page (M4 to M5)", "who": "Dinis", "since": "2026-12-02T00:10Z"},
+    {"what": "Approval of explainer film v1", "who": "Dinis", "since": "2026-12-01"},
+    {"what": "Whether the MSP inference (decision D4) leads the front page", "who": "Dinis", "since": "2026-12-01"},
+    {"what": "Two IASME-only points checked by a person in a browser", "who": "Dinis or a person he names", "since": "2026-12-01"}
+  ]
+}

@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__Cyber-Essentials",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "account-b",
+          "agent": "b.cyber-essentials@SovereignWebsite.dinis",
+          "agent_json": "/factory/dinis-cruz/account-b/agent.json"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-08T00:32Z"
 }
